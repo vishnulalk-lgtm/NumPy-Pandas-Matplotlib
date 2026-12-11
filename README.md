@@ -35,4 +35,3 @@ This project analyses employee data using Python.
 
 pip install -r requirements.txt
 
-python src/task03_analysis.py
