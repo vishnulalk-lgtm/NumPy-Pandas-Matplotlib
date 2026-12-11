@@ -1,0 +1,10 @@
+id,name,department,salary,city,head,budget
+5.0,Karthik,Finance,52000.0,Mumbai,Robert,400000
+2.0,Priya,HR,52000.0,Chennai,Sneha,300000
+8.0,Anitha,HR,48000.0,Mumbai,Sneha,300000
+3.0,Rahul,IT,60000.0,Bangalore,David,900000
+4.0,Divya,IT,75000.0,Chennai,David,900000
+7.0,Suresh,IT,68000.0,Chennai,David,900000
+,,Marketing,,,Anjali,250000
+1.0,Arun,Sales,30000.0,Chennai,John,500000
+6.0,Meena,Sales,52000.0,Bangalore,John,500000
